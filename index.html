@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NaijaCalc — Free Nigerian Finance & Career Tools</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6DY6Y9ZLDQ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-6DY6Y9ZLDQ');
+    </script>
+
+    <!-- 🌟 MONETAG MULTITAG AI INTEGRATION PLACEHOLDER 🌟 -->
+    <!-- Paste your global Monetag MultiTag script code directly below this comment line -->
+    
+    <!-- 🌟 ADSTERRA ANTI-ADBLOCK POPUNDER SCRIPT PLACEHOLDER 🌟 -->
+    <!-- Paste your Adsterra Popunder script code directly below this comment line -->
+
+    <style>
+        *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+        :root{
+            --bg: #f0fdf4;
+            --sf: #ffffff;
+            --sf2: #dcfce7;
+            --bdr: #bbf7d0;
+            --grn: #16a34a;
+            --grn2: #22c55e;
+            --grn3: #15803d;
+            --dk: #052e16;
+            --tx: #14532d;
+            --mt: #166534;
+            --lite: #4ade80;
+            --gold: #ca8a04;
+            --red: #dc2626;
+            --orange: #ea580c;
+            --sh: 0 4px 24px rgba(22,163,74,.12);
+            --sh2: 0 2px 8px rgba(22,163,74,.08);
+            --r: 14px;
+            --r-sm: 10px;
+        }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background: var(--bg);
+            color: var(--tx);
+            min-height: 100vh;
+            font-size: 15px;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(22,163,74,.10), transparent 60%), radial-gradient(ellipse 40% 30% at 90% 85%, rgba(21,128,61,.07), transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+        .wrap { max-width: 460px; margin: 0 auto; padding: 0 16px 64px; position: relative; z-index: 1; }
+        .hdr { padding: 18px 0 14px; display: flex; align-items: center; gap: 10px; border-bottom: 2px solid var(--bdr); margin-bottom: 20px; }
+        .logo { width: 38px; height: 38px; background: linear-gradient(135deg, var(--grn3), var(--grn2)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; box-shadow: 0 2px 10px rgba(22,163,74,.3); }
+        .brand { font-weight: 800; font-size: 16px; color: var(--dk); letter-spacing: -.3px; }
+        .brand-sub { font-size: 10px; font-weight: 500; color: var(--mt); letter-spacing: .5px; display: block; margin-top: 1px; }
+        .hdr-badge { margin-left: auto; font-size: 10px; font-weight: 700; color: var(--grn); background: rgba(22,163,74,.1); border: 1px solid rgba(22,163,74,.25); padding: 3px 10px; border-radius: 20px; letter-spacing: .3px; }
+        .hero { padding: 6px 0 22px; text-align: center; }
+        .hero h1 { font-weight: 800; font-size: clamp(22px, 6.5vw, 28px); line-height: 1.2; color: var(--dk); margin-bottom: 8px; letter-spacing: -.5px; }
+        .hero h1 .acc { color: var(--grn); }
+        .hero p { font-size: 13px; color: var(--mt); font-weight: 400; }
+        .tabs { display: flex; border: 1.5px solid var(--bdr); border-radius: var(--r-sm); overflow: hidden; margin-bottom: 16px; background: var(--sf2); }
+        .tab { flex: 1; padding: 11px 4px; border: none; background: transparent; font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 600; color: var(--mt); cursor: pointer; transition: all .15s; -webkit-tap-highlight-color: transparent; text-align: center; line-height: 1.3; }
+        .tab.on { background: var(--grn); color: white; }
+        .card { background: var(--sf); border: 1.5px solid var(--bdr); border-radius: var(--r); padding: 20px; margin-bottom: 14px; box-shadow: var(--sh); }
+        .card-title { font-weight: 700; font-size: 11px; color: var(--mt); text-transform: uppercase; letter-spacing: .8px; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+        .card-title::before { content: ''; width: 3px; height: 14px; background: linear-gradient(180deg, var(--grn), var(--grn2)); border-radius: 2px; }
+        .field { margin-bottom: 14px; }
+        label { display: block; font-size: 11px; font-weight: 600; color: var(--mt); margin-bottom: 5px; letter-spacing: .3px; text-transform: uppercase; }
+        .iw { display: flex; align-items: center; background: var(--bg); border: 1.5px solid var(--bdr); border-radius: var(--r-sm); overflow: hidden; transition: border-color .2s, box-shadow .2s; }
+        .iw:focus-within { border-color: var(--grn); box-shadow: 0 0 0 3px rgba(22,163,74,.12); }
+        .pfx { padding: 0 11px; font-size: 13px; font-weight: 700; color: var(--grn); background: rgba(22,163,74,.08); border-right: 1.5px solid var(--bdr); height: 44px; display: flex; align-items: center; min-width: 46px; justify-content: center; flex-shrink: 0; }
+        input[type=number], select { -webkit-appearance: none; appearance: none; background: transparent; border: none; outline: none; color: var(--dk); font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 500; padding: 0 12px; height: 44px; width: 100%; }
+        input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; }
+        select { cursor: pointer; }
+        .btn { width: 100%; padding: 15px; background: linear-gradient(135deg, var(--grn3), var(--grn2)); border: none; border-radius: var(--r-sm); color: white; font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 700; cursor: pointer; letter-spacing: .2px; transition: opacity .15s, transform .1s; -webkit-tap-highlight-color: transparent; margin-top: 4px; }
+        .btn:active { transform: scale(.98); opacity: .9; }
+        .res { display: none; animation: fadeUp .35s ease both; }
+        .res.show { display: block; }
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+        .result-hero { background: linear-gradient(135deg, #14532d, #166534); border-radius: var(--r); padding: 22px; text-align: center; margin-bottom: 14px; position: relative; overflow: hidden; }
+        .result-hero::before { content: '₦'; position: absolute; right: -10px; top: -10px; font-size: 100px; font-weight: 800; color: rgba(255,255,255,.05); line-height: 1; }
+        .rh-label { font-size: 11px; color: rgba(255,255,255,.7); text-transform: uppercase; letter-spacing: .8px; font-weight: 600; margin-bottom: 6px; }
+        .rh-value { font-size: clamp(32px, 10vw, 44px); font-weight: 800; color: #4ade80; line-height: 1; letter-spacing: -1.5px; margin-bottom: 4px; }
+        .rh-sub { font-size: 12px; color: rgba(255,255,255,.6); }
+        .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+        .stat-box { background: var(--sf2); border: 1.5px solid var(--bdr); border-radius: var(--r-sm); padding: 13px; text-align: center; }
+        .stat-val { font-size: 17px; font-weight: 800; color: var(--grn); margin-bottom: 3px; letter-spacing: -.5px; }
+        .stat-lbl { font-size: 10px; color: var(--mt); font-weight: 600; text-transform: uppercase; letter-spacing: .3px; }
+        .info-row { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(187,247,208,.5); }
+        .info-row:last-child { border: none; }
+        .ir-label { font-size: 13px; color: var(--mt); font-weight: 500; }
+        .ir-val { font-size: 13px; color: var(--dk); font-weight: 700; }
+        .panel { display: none; }
+        .panel.on { display: block; }
+        .tools-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+        .tool-link { display: flex; align-items: center; gap: 9px; background: var(--sf); border: 1.5px solid var(--bdr); border-radius: var(--r-sm); padding: 12px; text-decoration: none; color: var(--dk); transition: border-color .15s, background .15s; -webkit-tap-highlight-color: transparent; }
+        .tool-link:hover { border-color: var(--grn); background: var(--sf2); }
+        .tool-icon { font-size: 18px; width: 32px; height: 32px; background: var(--sf2); border-radius: 7px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+        .tool-name { font-weight: 700; font-size: 11px; margin-bottom: 1px; }
+        .tool-desc { font-size: 10px; color: var(--mt); }
+        footer { text-align: center; padding: 20px 0; font-size: 11px; color: var(--mt); border-top: 1.5px solid var(--bdr); margin-top: 24px; line-height: 1.9; }
+        .cookie-bar { position: fixed; bottom: 0; left: 0; right: 0; background: rgba(5,46,22,.97); border-top: 1.5px solid var(--bdr); padding: 12px 16px; display: flex; align-items: center; gap: 12px; z-index: 1000; backdrop-filter: blur(8px); font-size: 12px; color: rgba(187,247,208,.8); }
+        .cookie-bar.hidden { display: none; }
+        .cookie-bar p { flex: 1; line-height: 1.4; }
+        .cookie-bar a { color: #4ade80; }
+        .cookie-accept { background: var(--grn); color: white; border: none; padding: 8px 14px; border-radius: 8px; font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 700; cursor: pointer; flex-shrink: 0; -webkit-tap-highlight-color: transparent; }
+        .pills { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+        .pill { padding: 7px 12px; border-radius: 20px; border: 1.5px solid var(--bdr); background: var(--sf2); color: var(--mt); font-size: 11px; font-weight: 700; cursor: pointer; transition: all .15s; }
+        .pill.on { background: var(--grn); border-color: var(--grn); color: white; }
+    </style>
+</head>
+<body>
+
+<div class="wrap">
+    <header class="hdr">
+        <div class="logo">🇳🇬</div>
+        <div>
+            <span class="brand">NaijaCalc</span>
+            <span class="brand-sub">Free Nigerian Tools</span>
+        </div>
+        <div class="hdr-badge">100% FREE</div>
+    </header>
+
+    <section class="hero">
+        <h1>Nigeria Salary & <br><span class="acc">NYSC Calculator 2026</span></h1>
+        <p>Take-home pay · NYSC allowance by state · Civil service grade levels</p>
+    </section>
+
+    <nav class="tabs">
+        <button class="tab on" onclick="switchTab('nysc')">NYSC<br>ALLOWANCE</button>
+        <button class="tab" onclick="switchTab('salary')">SALARY<br>CALCULATOR</button>
+        <button class="tab" onclick="switchTab('civil')">CIVIL<br>SERVICE</button>
+    </nav>
+
+    <!-- TAB 1: NYSC -->
+    <div id="panel-nysc" class="panel on">
+        <div class="card">
+            <div class="card-title">NYSC Monthly Allowance Calculator</div>
+            <div class="field">
+                <label>Deployment State</label>
+                <div class="iw">
+                    <select id="nysc-state">
+                        <option value="5000">📍 Lagos State — ₦5,000</option>
+                        <option value="5000">Abuja (FCT) — ₦5,000</option>
+                        <option value="10000">Rivers State — ₦10,000</option>
+                        <option value="5000">Delta State — ₦5,000</option>
+                        <option value="0">Ogun State — ₦0</option>
+                        <option value="0">Anambra State — ₦0</option>
+                        <option value="0">Edo State — ₦0</option>
+                        <option value="0">Imo State — ₦0</option>
+                        <option value="0">Oyo State — ₦0</option>
+                        <option value="0">Kano State — ₦0</option>
+                        <option value="0">Kaduna State — ₦0</option>
+                        <option value="0">Enugu State — ₦0</option>
+                        <option value="0">Cross River State — ₦0</option>
+                        <option value="0">Akwa Ibom State — ₦0</option>
+                        <option value="0">Borno State — ₦0</option>
+                        <option value="0">Other States — ₦0</option>
+                    </select>
+                </div>
+            </div>
+            <div class="field">
+                <label>PPA Monthly Allowance (Meal/Transport)</label>
+                <div class="iw">
+                    <span class="pfx">₦</span>
+                    <input type="number" id="ppa-allow" value="10000" placeholder="0">
+                </div>
+            </div>
+            <div class="field">
+                <label>Other Monthly Income (Optional)</label>
+                <div class="iw">
+                    <span class="pfx">₦</span>
+                    <input type="number" id="other-income" value="0" placeholder="0">
+                </div>
+            </div>
+            <button class="btn" onclick="calcNYSC()">Calculate NYSC Total Income →</button>
+        </div>
+
+        <div id="res-nysc" class="res">
+            <div class="result-hero">
+                <div class="rh-label">Monthly NYSC Income</div>
+                <div id="nysc-total" class="rh-value">₦0</div>
+                <div id="nysc-sub" class="rh-sub">Fed stipend + State allowance + PPA</div>
+            </div>
+            <div class="stat-grid">
+                <div class="stat-box">
+                    <div class="stat-val">₦33,000</div>
+                    <div class="stat-lbl">Federal Stipend</div>
+                </div>
+                <div class="stat-box">
+                    <div id="nysc-state-out" class="stat-val">₦0</div>
+                    <div class="stat-lbl">State Top-Up</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="info-row"><span class="ir-label">Federal Government Stipend</span><span class="ir-val">₦33,000</span></div>
+                <div class="info-row"><span class="ir-label">State Government Allowance</span><span id="nysc-state-row" class="ir-val">₦0</span></div>
+                <div class="info-row"><span class="ir-label">PPA Allowance</span><span id="nysc-ppa-row" class="ir-val">₦0</span></div>
+                <div class="info-row"><span class="ir-label">Other Income</span><span id="nysc-other-row" class="ir-val">₦0</span></div>
+                <div class="info-row" style="border-top:2px solid var(--bdr); margin-top:8px; padding-top:12px;">
+                    <span class="ir-label" style="font-weight:700;">Total Monthly Income</span><span id="nysc-total-row" class="ir-val" style="color:var(--grn);">₦0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 2: SALARY -->
+    <div id="panel-salary" class="panel">
+        <div class="card">
+            <div class="card-title">Take-Home Salary Calculator</div>
+            <div class="field">
+                <label>Select Profession (Sets Typical Baseline)</label>
+                <div class="iw">
+                    <select id="profession" onchange="profChange()">
+                        <option value="0">-- Select Profession or Enter Custom Below --</option>
+                        <option value="250000">👔 Software Engineer — ₦250,000</option>
+                        <option value="90000">Nurse / Midwife — ₦90,000</option>
+                        <option value="50000">Secondary School Teacher — ₦50,000</option>
+                        <option value="120000">Accountant / Auditor — ₦120,000</option>
+                        <option value="350000">Medical Doctor — ₦350,000</option>
+                    </select>
+                </div>
+            </div>
+            <div class="field">
+                <label>Monthly Gross Salary (₦)</label>
+                <div class="iw">
+                    <span class="pfx">₦</span>
+                    <input type="number" id="gross-salary" value="100000" placeholder="0" oninput="calcSalary()">
+                </div>
+            </div>
+            <div class="field">
+                <label>Pension Scheme</label>
+                <div class="iw">
+                    <select id="pension-type" onchange="calcSalary()">
+                        <option value="0.08">🏦 Employee 8% (Standard CPS)</option>
+                        <option value="0">No Pension (Informal sector)</option>
+                    </select>
+                </div>
+            </div>
+            <button class="btn" onclick="calcSalary()">Calculate Take-Home Pay →</button>
+        </div>
+
+        <div id="res-salary" class="res">
+            <div class="result-hero">
+                <div class="rh-label">Monthly Take-Home Pay</div>
+                <div id="net-salary" class="rh-value">₦0</div>
+                <div id="sal-sub" class="rh-sub">After PAYE tax & pension deductions</div>
+            </div>
+            <div class="card">
+                <div class="info-row"><span class="ir-label">Gross Monthly Salary</span><span id="sal-gross-row" class="ir-val">₦0</span></div>
+                <div class="info-row"><span class="ir-label">Consolidated Relief Allowance (CRA)</span><span id="sal-cra-row" class="ir-val">₦0</span></div>
+                <div class="info-row"><span class="ir-label">Monthly PAYE Tax</span><span id="sal-tax-row" class="ir-val">₦0</span></div>
+                <div class="info-row"><span class="ir-label">Monthly Pension Deduction</span><span id="sal-pension-row" class="ir-val">₦0</span></div>
+                <div class="info-row" style="border-top:2px solid var(--bdr); margin-top:8px; padding-top:12px;">
+                    <span class="ir-label" style="font-weight:700;">Net Take-Home Pay</span><span id="sal-net-row" class="ir-val" style="color:var(--grn);">₦0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TAB 3: CIVIL SERVICE -->
+    <div id="panel-civil" class="panel">
+        <div class="card">
+            <div class="card-title">Federal Civil Service Grade Level Salary</div>
+            <div class="field">
+                <label>Select Grade Level</label>
+                <div class="pills" id="gl-pills">
+                    <div class="pill on" onclick="selectGL(this, 90000, 'GL 07')">GL 07</div>
+                    <div class="pill" onclick="selectGL(this, 120000, 'GL 08')">GL 08</div>
+                    <div class="pill" onclick="selectGL(this, 150000, 'GL 09')">GL 09</div>
+                    <div class="pill" onclick="selectGL(this, 180000, 'GL 10')">GL 10</div>
+                    <div class="pill" onclick="selectGL(this, 220000, 'GL 12')">GL 12</div>
+                </div>
+            </div>
+            <button class="btn" onclick="calcCivil()">Show Full Salary Package →</button>
+        </div>
+
+        <div id="res-civil" class="res">
+            <div class="result-hero">
+                <div class="rh-label">Total Monthly Package</div>
+                <div id="civil-total" class="rh-value">₦112,500</div>
+                <div id="civil-sub" class="rh-sub">GL 07 Step 1 — Federal Civil Service</div>
+            </div>
+            <div class="card">
+                <div class="info-row"><span class="ir-label">Basic Salary</span><span id="civil-basic" class="ir-val">₦90,000</span></div>
+                <div class="info-row"><span class="ir-label">Housing Allowance (15%)</span><span id="civil-housing" class="ir-val">₦13,500</span></div>
+                <div class="info-row"><span class="ir-label">Transport Allowance (10%)</span><span id="civil-transport" class="ir-val">₦9,000</span></div>
+                <div class="info-row" style="border-top:2px solid var(--bdr); margin-top:8px; padding-top:12px;">
+                    <span c
